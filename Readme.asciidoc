@@ -1,0 +1,22 @@
+= KeywordTools
+jjlee <jj76.lee@navercorp.com>
+v1.0, 2016-04-29
+:toc: 
+
+이 문서는 키워드도구가 제공하는 기능에 대해 기술한다.
+
+:source: https://github.com/jj76lee/KeywordTools
+
+
+== 설명
+* Rating: 각종 문서에서 키워드를 추출하여, 연관도를 계산
+* ETL: 여러 데이터 소스에서 정보추출 변환 데이터 소스에 추가
+* 링크: {source}
+
+== ETL
+* ETL작업 명세: json, plain text 기반 
+* 지원 데이터소스: RDB, HDFS, LocalFS, Hive, ...
+* 작업 관리: 수행시간, 성공실패 이력, ...
+
+== Rating
+* 연관도 평가 로직
